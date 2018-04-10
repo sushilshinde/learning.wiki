@@ -23,3 +23,7 @@ https://www.youtube.com/watch?v=m6c1taeoQ28&list=PLvifRcqOOwF-0bTs7cVeiiddfbjbeF
 ## CS
 
 https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZveu
+
+## Security 
+
+https://www.youtube.com/watch?v=bMC_OuHReA8&list=PLvifRcqOOwF-z2sfMb3w0uQzd7PfaLFlU
