@@ -2,7 +2,7 @@
 
 https://in.udacity.com/course/introduction-to-operating-systems--ud923
 
-https://www.class-central.com/course/udacity-advanced-operating-systems-1016
+https://in.udacity.com/course/advanced-operating-systems--ud189
 
 ## Networking
 
