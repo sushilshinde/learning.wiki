@@ -1,0 +1,21 @@
+# OS 
+
+https://in.udacity.com/course/introduction-to-operating-systems--ud923
+
+https://www.class-central.com/course/udacity-advanced-operating-systems-1016
+
+# Networking
+
+https://classroom.udacity.com/courses/ud436
+
+https://lagunita.stanford.edu/courses/Engineering/Networking-SP/SelfPaced/about
+
+https://www.youtube.com/watch?v=n2D1o-aM-2s&list=PLh94XVT4dq02frQRRZBHzvj2hwuhzSByN
+
+# Linux++
+
+https://www.youtube.com/watch?v=wBp0Rb-ZJak&t=10893s
+
+https://www.youtube.com/watch?v=oxuRxtrO2Ag
+
+https://www.youtube.com/watch?v=m6c1taeoQ28&list=PLvifRcqOOwF-0bTs7cVeiiddfbjbeFWfy
