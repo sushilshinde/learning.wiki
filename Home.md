@@ -3,7 +3,7 @@
 https://github.com/sushilshinde/learning/wiki/Computer-Engineering-in-Hurry
 
 ## Web Development
-_typing..._
+https://github.com/sushilshinde/learning/wiki/Web-Development
 
 ## Databases
 _typing..._
