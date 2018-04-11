@@ -6,7 +6,7 @@ https://github.com/sushilshinde/learning/wiki/Computer-Engineering-in-Hurry
 https://github.com/sushilshinde/learning/wiki/ai
 
 ## Web Development
-_Compiling..._
+_Typing..._
 
 ## Databases
-_Compiling..._
+_Typing..._
