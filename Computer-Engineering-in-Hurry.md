@@ -1,3 +1,7 @@
+## General
+
+https://www.youtube.com/watch?v=JLrK_NNekh0&list=PL46_gdBNZZpTZ2YmU1gt7H_UC_5fptZgy
+
 ## OS 
 
 https://in.udacity.com/course/introduction-to-operating-systems--ud923
