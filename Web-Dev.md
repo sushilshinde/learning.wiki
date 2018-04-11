@@ -3,10 +3,15 @@ Web development skill isn't a single language skill, it's a stack of technologie
 ## Client Side 
 ### Fundamentals 
 HTML, CSS, JavaScript
+_typing..._
+
 ### Libraries and Frameworks
+_typing..._
 
 ## Server Side
 ### NodeJS Track
-### Java Track
+_typing..._
 
+### Java Track
+_typing..._
 
