@@ -10,7 +10,16 @@ https://github.com/sushilshinde/learning/wiki/Programming-Languages
 https://github.com/sushilshinde/learning/wiki/Web-Development
 
 ## Databases
+https://github.com/sushilshinde/learning/wiki/Databases
+
+## DevOps
+_typing..._
+
+## Dockers
 _typing..._
 
 ## AI/ML/DS/Whatever
+https://github.com/sushilshinde/learning/wiki/ai
+
+## Blockchain
 https://github.com/sushilshinde/learning/wiki/ai
