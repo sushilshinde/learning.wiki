@@ -1,12 +1,13 @@
-There are two general trends in Databases SQL and NoSQL
+There are two general trends in Databases RDBMS/SQL and NoSQL
 
-## SQL
+## RDBMS
 https://in.udacity.com/interview-skill-certification/intro-to-relational-databases--ud197
+### RDBMS Adminstration
+_typing..._
 
 ## NoSQL
-Introduction Talk
+### Introduction Talk
 https://www.youtube.com/watch?v=ASiU89Gl0F0
 There are fours types of NoSQL DBs
-
-### Adminstration
+### NoSQ Adminstration
 _typing..._
