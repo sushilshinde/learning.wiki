@@ -1,4 +1,4 @@
-This is my personal list of courses that I feel are necessary to help you become aware of the Computer, Networking, Programming and Security.
+This is my personal list of courses that I feel are necessary to help you become aware of the Computer, Internet, Networking, Development/Programming, Security, and new areas like Blockchain, Data Science and Machine learning.
 
 ## Computer Engineering/Science in Hurry
 https://github.com/sushilshinde/learning/wiki/Computer-Engineering-in-Hurry
