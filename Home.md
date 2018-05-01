@@ -22,4 +22,5 @@ _typing..._
 https://github.com/sushilshinde/learning/wiki/ai
 
 ## Blockchain
-https://github.com/sushilshinde/learning/wiki/ai
+_typing..._
+
