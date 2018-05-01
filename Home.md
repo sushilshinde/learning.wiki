@@ -18,9 +18,12 @@ _typing..._
 ## Dockers
 _typing..._
 
+## Event-Based architectures and Data pipelines
+_typing..._
+
 ## AI/ML/DS/Whatever
 https://github.com/sushilshinde/learning/wiki/ai
 
-## Blockchain
+## Blockchain and Decentralized apps
 _typing..._
 
