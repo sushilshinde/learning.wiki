@@ -24,7 +24,7 @@ https://www.youtube.com/watch?v=oxuRxtrO2Ag
 
 https://www.youtube.com/watch?v=m6c1taeoQ28&list=PLvifRcqOOwF-0bTs7cVeiiddfbjbeFWfy
 
-## CS
+## Computer Science
 
 https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZveu
 
