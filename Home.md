@@ -16,7 +16,7 @@ https://github.com/sushilshinde/learning/wiki/Databases
 
 # Advanced Stack
 
-## DevOps
+## DevOps and CICD
 _typing..._
 
 ## Dockers
