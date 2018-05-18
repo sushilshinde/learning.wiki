@@ -8,6 +8,8 @@ https://in.udacity.com/course/introduction-to-operating-systems--ud923
 
 https://in.udacity.com/course/advanced-operating-systems--ud189
 
+https://www.coursera.org/learn/nand2tetris2
+
 ## Networking
 
 https://classroom.udacity.com/courses/ud436
@@ -29,6 +31,10 @@ https://www.youtube.com/watch?v=m6c1taeoQ28&list=PLvifRcqOOwF-0bTs7cVeiiddfbjbeF
 https://www.youtube.com/watch?v=ZihywtixUYo
 
 https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZveu
+
+## Programming languages
+
+https://github.com/sushilshinde/learning/wiki/Programming-Languages
 
 ## Security 
 
