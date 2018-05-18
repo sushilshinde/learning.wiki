@@ -7,5 +7,5 @@ https://github.com/sushilshinde/learning/wiki/IT-Skills
 
 https://github.com/sushilshinde/learning/wiki/Geeky-Stuff
 
-# Photography and Photo-editing
+# Photography, Videography and Editing
 _typing..._
