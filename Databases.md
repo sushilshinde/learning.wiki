@@ -1,6 +1,7 @@
 There are two general trends in Databases RDBMS/SQL and NoSQL
 
 ## RDBMS
+https://www.udacity.com/course/database-systems-concepts-design--ud150
 https://in.udacity.com/interview-skill-certification/intro-to-relational-databases--ud197
 ### RDBMS Adminstration
 _typing..._
