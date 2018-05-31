@@ -1,3 +1,6 @@
+## Inspiration this movie was written by AI
+https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/
+
 ## Essence of linear algebra
 https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab
 
