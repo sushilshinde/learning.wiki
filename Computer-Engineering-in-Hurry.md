@@ -49,6 +49,5 @@ Don't jump here without networking
 ### Documentary 
 https://www.youtube.com/watch?v=fX3JReuIMyo
 
-
-## Crypto
+### Crypto
 https://www.youtube.com/watch?v=bMC_OuHReA8&list=PLvifRcqOOwF-z2sfMb3w0uQzd7PfaLFlU
