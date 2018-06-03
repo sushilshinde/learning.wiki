@@ -18,6 +18,9 @@ https://lagunita.stanford.edu/courses/Engineering/Networking-SP/SelfPaced/about
 
 https://www.youtube.com/watch?v=n2D1o-aM-2s&list=PLh94XVT4dq02frQRRZBHzvj2hwuhzSByN
 
+### Wireless fundamentals 
+https://www.youtube.com/watch?v=dwDRAqfA7GI
+
 ## Linux++
 
 https://www.youtube.com/watch?v=wBp0Rb-ZJak&t=10893s
