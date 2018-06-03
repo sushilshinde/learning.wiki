@@ -44,5 +44,11 @@ https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZ
 https://github.com/sushilshinde/learning/wiki/Programming-Languages
 
 ## Security 
+Don't jump here without networking 
 
+### Documentary 
+https://www.youtube.com/watch?v=fX3JReuIMyo
+
+
+## Crypto
 https://www.youtube.com/watch?v=bMC_OuHReA8&list=PLvifRcqOOwF-z2sfMb3w0uQzd7PfaLFlU
