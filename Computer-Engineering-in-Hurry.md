@@ -25,6 +25,8 @@ https://www.youtube.com/playlist?list=PLOJ90lZMljFdskmsGDug6DYc1_HtFcoZ7
 
 ## Linux++
 
+https://www.cybrary.it/course/comptia-linux-plus/
+
 https://www.youtube.com/watch?v=wBp0Rb-ZJak&t=10893s
 
 https://www.youtube.com/watch?v=oxuRxtrO2Ag
