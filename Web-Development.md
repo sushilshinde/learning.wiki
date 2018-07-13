@@ -9,12 +9,12 @@ _typing..._
 ### Libraries and Frameworks
 _typing..._
 
+### Networking for developers
+https://classroom.udacity.com/courses/ud256
 
 ## Server Side
 Choose course based on the language you are comfortable with but JavaScript is the most hired skill according to recent Stackoverflow survey.
 
-### Networking for developers
-https://classroom.udacity.com/courses/ud256
 
 ### NodeJS(JavaScript) Track
 _typing..._
