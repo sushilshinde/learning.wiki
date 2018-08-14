@@ -1,5 +1,7 @@
 ## Foundation
 
+This is a very good course for even if you don't what computer is but enlightening for the advanced learners
+
 https://www.youtube.com/watch?v=JLrK_NNekh0&list=PL46_gdBNZZpTZ2YmU1gt7H_UC_5fptZgy
 
 ## Understand Desktop/Computer Hardware
