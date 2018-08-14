@@ -2,6 +2,10 @@
 
 https://www.youtube.com/watch?v=JLrK_NNekh0&list=PL46_gdBNZZpTZ2YmU1gt7H_UC_5fptZgy
 
+## Understand Desktop/Computer Hardware
+
+https://www.youtube.com/watch?v=2eLe7uz-7CM
+
 ## OS 
 
 https://in.udacity.com/course/introduction-to-operating-systems--ud923
@@ -17,6 +21,7 @@ https://classroom.udacity.com/courses/ud436
 https://lagunita.stanford.edu/courses/Engineering/Networking-SP/SelfPaced/about
 
 https://www.youtube.com/watch?v=n2D1o-aM-2s&list=PLh94XVT4dq02frQRRZBHzvj2hwuhzSByN
+
 
 ### Wireless
 https://www.youtube.com/watch?v=dwDRAqfA7GI
