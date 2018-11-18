@@ -60,7 +60,7 @@ https://classroom.udacity.com/courses/ud206
 
 # Time to dive deep.
 
-If you finished above courses, definitely you are tenacious. 
+If you finished above courses, you are tenacious :) 
 
 ## Map of computer science 
 Check out the map of computer science, this is important to understand which piece of the computer science we are learning. 
