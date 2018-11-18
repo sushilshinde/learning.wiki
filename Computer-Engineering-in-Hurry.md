@@ -68,7 +68,9 @@ Check out the map of computer science, this is important to understand which pie
 https://www.youtube.com/watch?v=SzJ46YA_RaA
 
 ## Computer Science
- 
+
+CS50 is most celebrated MIT's open courseware course. Is taught by rockstar lecturer, just have a look.
+
 https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZveu
 
 ## Programming languages
