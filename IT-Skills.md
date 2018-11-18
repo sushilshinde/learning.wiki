@@ -1,4 +1,4 @@
-This is a personal list of courses that I feel are necessary to help you become aware of the Computer, Internet, Networking, Development/Programming, Security, and new areas like Blockchain, Data Science and Machine learning. These are mostly free courses are very good.
+This is a personal list of courses that I feel are necessary to help you become aware of the Computer, Internet, Networking, Development/Programming, Security, and new areas like Blockchain, Data Science and Machine learning. These are free and very good courses.
 
 # Basics
 
