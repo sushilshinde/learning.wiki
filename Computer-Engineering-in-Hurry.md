@@ -52,11 +52,11 @@ https://www.youtube.com/watch?v=m6c1taeoQ28&list=PLvifRcqOOwF-0bTs7cVeiiddfbjbeF
 
 https://classroom.udacity.com/courses/ud206
 
-# If you finished above courses, definitely you are tenacious. Time to deep dive.
 
+
+# If you finished above courses, definitely you are tenacious. Time to dive deep.
 
 ## Computer Science
-
  
 https://www.youtube.com/watch?v=ZihywtixUYo
 
