@@ -2,7 +2,7 @@ In college and university academics, Computer Engineering and Computer Science a
 
 Computer and software skills very easy to learn and are very intuitive if they are learned as they are not from the exam point of view. There is a joy in understanding the technology and a creating one.
 
-My whole point of creating this list of courses is to reduce the struggle, money and time of students while finding a job. Also, want to emphasize how interesting and easy it is to learn technology and become skillful and employable quickly (probably within 6 to 8 months even faster)
+My whole point of creating this list of courses is to reduce the struggle, money and time of students while finding a job. Also, want to emphasize how interesting and easy it is to learn technology and become skillful and employable quickly (probably within 6 to 8 months even earlier)
 
 **Course Guidelines**
 
