@@ -1,8 +1,10 @@
-In college and university academics, these subjects are made very difficult to understand also perceived very difficult because they are seen through the lenses of inexperienced lecturers and exam oriented culture. In most universities staff never worked in the industries even people setting syllabus don't have any technical experience. When it comes to doing something or create something these models of learning aren't very useful. In most cases, it's waste of time. I think computer and software skills very easy to learn and are very intuitive if they are learned as they are not from the exam point of view. You can find a job quickly if you don't rely on these university courses and create your own path. There is a joy in understanding the technology and a creating one.
+In college and university academics, these subjects are made very difficult to understand also perceived very difficult because they are seen through the lenses of inexperienced lecturers and exam oriented culture. In most universities staff never worked in the industries even people setting syllabus don't have any technical experience. When it comes to doing something or create something these models of learning aren't very useful. In most cases, it's waste of time. 
+
+Computer and software skills very easy to learn and are very intuitive if they are learned as they are not from the exam point of view. There is a joy in understanding the technology and a creating one.
 
 In each section there are multiple courses, you should finish and practice at least one course in a section. Do the second and third round if possible. For the repetition choose the next course in the same section and complete the iteration. Best way to master is to learn to visualize the concept by repeating courses and practice. Repeat the same or similar courses and not take any notes at all. Takings note in technical learning isn't much useful. Embed the learning with experience and practice you will never have to remember stuff while interviews and solving problems.
 
-My whole point of creating this list of courses is made everybody understand how interesting and easy it is to learn technology and become skillful and employable(which is not useful nowadays)
+My whole point of creating this list of courses is to reduce the struggle, money and time of students while finding a job. Also, want to emphasize how interesting and easy it is to learn technology and become skillful and employable quickly (probably within 6 to 8 months even faster)
 
 ## Foundation
 
