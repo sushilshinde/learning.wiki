@@ -21,11 +21,24 @@ Get hands-on JavaScript
 https://www.youtube.com/watch?v=s6R0VEdoVt4&list=PLqq-6Pq4lTTYFJxC9NLJ7dSTI5Z1WWB6K
 
 ### Libraries and Frameworks
+#### There are no such HTML libraries
+
+#### CSS libraries 
 
 Before learning CSS libraries learn CSS layouts for desktops and mobiles, it is called Responsive layouts
-
 https://www.youtube.com/watch?v=M3qBpPw77qo
- 
+
+Learn Bootstrap with project
+
+https://www.youtube.com/watch?v=Ht1F9KuhJO4
+
+### JavaScript libraries 
+
+#### Jquery 
+Use of Jquery is declining but it is still a powerful general purpose DOM manipulation library.
+
+https://www.youtube.com/watch?v=h8TY-dLj280
+
 
 
 ## Server Side
