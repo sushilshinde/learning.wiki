@@ -2,7 +2,7 @@ In each section there are multiple courses, you should finish and practice at le
 
 ## Foundation
 
-This is a very good course for even if you don't know what computer is but useful for the advanced learners. This course is coming from MIT experts.
+This is a very good course for even if you don't know what computer is but also a treasure for the advanced learners. This course is coming from MIT experts.
 
 https://www.youtube.com/watch?v=JLrK_NNekh0&list=PL46_gdBNZZpTZ2YmU1gt7H_UC_5fptZgy
 
