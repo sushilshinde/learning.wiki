@@ -1,3 +1,5 @@
+In each section there are multiple courses, you should one least in one section and for the repeat choose next course in the same section and complete the iteration. Best way to learn is to learn is visualize the concept and repeat the same or similar courses and not take any notes at all.
+
 ## Foundation
 
 This is a very good course for even if you don't what computer is but enlightening for the advanced learners
@@ -9,6 +11,8 @@ https://www.youtube.com/watch?v=JLrK_NNekh0&list=PL46_gdBNZZpTZ2YmU1gt7H_UC_5fpt
 https://www.cybrary.it/course/comptia-aplus/
 
 ## OS 
+
+Do one course but multiple will always enhance your understanding
 
 https://in.udacity.com/course/introduction-to-operating-systems--ud923
 
