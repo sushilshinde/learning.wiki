@@ -73,3 +73,8 @@ https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZ
 
 https://github.com/sushilshinde/learning/wiki/Programming-Languages
 
+## Data Structures
+
+This course is in Python, amazing opportunity to learn, a great language and the DS. 
+
+https://in.udacity.com/course/data-structures-and-algorithms-in-python--ud513
