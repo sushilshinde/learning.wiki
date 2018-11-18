@@ -28,9 +28,6 @@ https://www.youtube.com/watch?v=M3qBpPw77qo
  
 
 
-### Networking for developers
-https://classroom.udacity.com/courses/ud256
-
 ## Server Side
 Choose course based on the language you are comfortable with but JavaScript is the most hired skill according to recent Stackoverflow survey.
 
@@ -46,4 +43,7 @@ https://www.youtube.com/watch?v=Vvnliarkw48
 
 ### Python Track
 
+## Extras
 
+### Networking for developers
+https://classroom.udacity.com/courses/ud256
