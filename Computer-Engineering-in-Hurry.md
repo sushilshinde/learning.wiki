@@ -1,4 +1,4 @@
-In college and university academics, these subjects are made very difficult to understand also perceived very difficult because they are seen through the lenses of inexperienced lecturers and exam oriented culture. In most universities staff never worked in the industries even people setting syllabus don't have any technical experience. When it comes to doing something or create something these models of learning aren't very useful. In most cases, it's waste of time. 
+In college and university academics, Computer Engineering and Computer Science are made very difficult to understand also perceived very difficult because they are seen through the lenses of inexperienced lecturers and exam oriented culture. In most universities staff never worked in the industries even people setting syllabus don't have any technical experience. When it comes to doing something or create something these models of learning aren't very useful. In most cases, it's waste of time. 
 
 Computer and software skills very easy to learn and are very intuitive if they are learned as they are not from the exam point of view. There is a joy in understanding the technology and a creating one.
 
