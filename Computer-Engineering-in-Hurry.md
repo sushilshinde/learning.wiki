@@ -40,7 +40,9 @@ https://www.youtube.com/playlist?list=PLOJ90lZMljFdskmsGDug6DYc1_HtFcoZ7
 
 ## Linux++
 
-Linux is a darling, nothing more I can say about it.
+`Linux runs 90 percent of the public cloud workload. Plus, Linux also has 62 percent of the embedded market share, and 99 percent of the supercomputer market share. Eighty-two percent of all the smartphones in the world run on Linux`
+
+Plus Linux is a darling.
 
 https://www.cybrary.it/course/comptia-linux-plus/
 
