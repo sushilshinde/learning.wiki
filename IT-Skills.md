@@ -19,7 +19,11 @@ https://github.com/sushilshinde/learning/wiki/Security
 ## REST API
 ### Frameworks
 
-Java : Springboot, Dropwizard, Jersey
+Java Stack 
+
+https://www.youtube.com/watch?v=xkKcdK1u95s&list=PLqq-6Pq4lTTZh5U8RbdXq0WaYvZBz2rbn
+
+There are other alternatives Springboot, Dropwizard
 
 NodeJS : Express
 
