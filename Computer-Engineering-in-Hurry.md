@@ -1,4 +1,4 @@
-In each section there are multiple courses, you should finish and practice at least one course in one section and for the repetition choose the next course in the same section and complete the iteration. Best way to learn is to learn is to visualize the concept through repetition and repeat the same or similar courses and not take any notes at all.
+In each section there are multiple courses, you should finish and practice at least one course in one section. Do the second and third round. For the repetition choose the next course in the same section and complete the iteration. Best way to learn is to learn is to visualize the concept through repeating courses and practice. Repeat the same or similar courses and not take any notes at all. Takings note in technical learning isn't much useful. Embed the learning with experience and practice you will never have to remember stuff while interviewing and solving problems.
 
 ## Foundation
 
