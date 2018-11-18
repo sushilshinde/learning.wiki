@@ -55,6 +55,8 @@ https://www.youtube.com/watch?v=m6c1taeoQ28&list=PLvifRcqOOwF-0bTs7cVeiiddfbjbeF
 https://classroom.udacity.com/courses/ud206
 
 
+***
+
 
 # Time to dive deep.
 
