@@ -10,9 +10,11 @@ https://www.youtube.com/watch?v=JLrK_NNekh0&list=PL46_gdBNZZpTZ2YmU1gt7H_UC_5fpt
 
 https://www.cybrary.it/course/comptia-aplus/
 
+Most of the cybrary.it courses are free and the contents are really good. There is also a mobile app. 
+
 ## OS 
 
-Do one course but multiple will always enhance your understanding
+OS is a vast area and the most interesting one more your learn more you will like it. Always worth spending time learning OS fundamentals especially Linux distros.
 
 https://in.udacity.com/course/introduction-to-operating-systems--ud923
 
@@ -21,6 +23,8 @@ https://in.udacity.com/course/advanced-operating-systems--ud189
 https://www.coursera.org/learn/nand2tetris2
 
 ## Networking
+
+Just like OS networking is the most essential area of where developers and admins need to understand. You can't almost understand cloud infrastructures and infrastructures in general without networking. Understanding of networking will empower you like nothing like before, trust me on this. We as developers aren't totally unaware of the networking. You will fall in love with networking over and again. 
 
 https://classroom.udacity.com/courses/ud436
 
