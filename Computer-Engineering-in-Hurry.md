@@ -67,8 +67,6 @@ https://www.youtube.com/watch?v=SzJ46YA_RaA
 
 ## Computer Science
  
-https://www.youtube.com/watch?v=ZihywtixUYo
-
 https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZveu
 
 ## Programming languages
