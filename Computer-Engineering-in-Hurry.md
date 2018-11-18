@@ -4,6 +4,8 @@ Computer and software skills very easy to learn and are very intuitive if they a
 
 My whole point of creating this list of courses is to reduce the struggle, money and time of students while finding a job. Also, want to emphasize how interesting and easy it is to learn technology and become skillful and employable quickly (probably within 6 to 8 months even faster)
 
+**About Course Compilations**
+
 In each section there are multiple courses, you should finish and practice at least one course in a section. Do the second and third round if possible. For the repetition choose the next course in the same section and complete the iteration. Best way to master is to learn to visualize the concept by repeating courses and practice. Repeat the same or similar courses and not take any notes at all. Takings note in technical learning isn't much useful. Embed the learning with experience and practice you will never have to remember stuff while interviews and solving problems.
 
 
