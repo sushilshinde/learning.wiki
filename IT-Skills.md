@@ -1,6 +1,6 @@
 This is a personal list of courses that I feel are necessary to help you become aware of the Computer, Internet, Networking, Development/Programming, Security, and new areas like Blockchain, Data Science and Machine learning. These are mostly free courses are very good.
 
-# Basics Stack
+# Basics
 
 ## Computer Engineering/Science in Hurry
 https://github.com/sushilshinde/learning/wiki/Computer-Engineering-in-Hurry
@@ -11,6 +11,8 @@ https://github.com/sushilshinde/learning/wiki/Web-Development
 ## Databases
 https://github.com/sushilshinde/learning/wiki/Databases
 
+## Security 
+https://github.com/sushilshinde/learning/wiki/Security
 
 # Advanced Stack
 
