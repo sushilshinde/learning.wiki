@@ -1,8 +1,8 @@
-In each section there are multiple courses, you should finish and practice at least one course in one section. Do the second and third round. For the repetition choose the next course in the same section and complete the iteration. Best way to learn is to learn is to visualize the concept through repeating courses and practice. Repeat the same or similar courses and not take any notes at all. Takings note in technical learning isn't much useful. Embed the learning with experience and practice you will never have to remember stuff while interviewing and solving problems.
+In each section there are multiple courses, you should finish and practice at least one course in one section. Do the second and third round. For the repetition choose the next course in the same section and complete the iteration. Best way to learn is to learn is to visualize the concept by repeating courses and practice. Repeat the same or similar courses and not take any notes at all. Takings note in technical learning isn't much useful. Embed the learning with experience and practice you will never have to remember stuff while interviewing and solving problems.
 
 ## Foundation
 
-This is a very good course for even if you don't what computer is but enlightening for the advanced learners
+This is a very good course for even if you don't know what computer is but useful for the advanced learners. This course is coming from MIT experts.
 
 https://www.youtube.com/watch?v=JLrK_NNekh0&list=PL46_gdBNZZpTZ2YmU1gt7H_UC_5fptZgy
 
