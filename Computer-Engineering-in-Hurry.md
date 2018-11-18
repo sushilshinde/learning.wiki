@@ -56,7 +56,8 @@ https://classroom.udacity.com/courses/ud206
 
 # If you finished above courses, definitely you are tenacious. Time to dive deep.
 
-## Check out the map of computer science, this is important to understand which piece of the computer science we are learning.
+## Map of computer science 
+Check out the map of computer science, this is important to understand which piece of the computer science we are learning. 
 
 https://www.youtube.com/watch?v=SzJ46YA_RaA
 
