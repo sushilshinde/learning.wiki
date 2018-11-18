@@ -40,6 +40,8 @@ https://www.youtube.com/playlist?list=PLOJ90lZMljFdskmsGDug6DYc1_HtFcoZ7
 
 ## Linux++
 
+Linux is a darling, nothing more I can say about it.
+
 https://www.cybrary.it/course/comptia-linux-plus/
 
 https://www.youtube.com/watch?v=wBp0Rb-ZJak&t=10893s
@@ -50,8 +52,12 @@ https://www.youtube.com/watch?v=m6c1taeoQ28&list=PLvifRcqOOwF-0bTs7cVeiiddfbjbeF
 
 https://classroom.udacity.com/courses/ud206
 
+# If you finished above courses, definitely you are tenacious. Time to deep dive.
+
+
 ## Computer Science
 
+ 
 https://www.youtube.com/watch?v=ZihywtixUYo
 
 https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZveu
@@ -61,7 +67,7 @@ https://www.youtube.com/watch?v=y62zj9ozPOM&list=PLhQjrBD2T3828ZVcVzEIhsHVgjANGZ
 https://github.com/sushilshinde/learning/wiki/Programming-Languages
 
 ## Security 
-Don't jump here without networking 
+Don't jump here without networking and Operating system courses.
 
 ### Documentary 
 https://www.youtube.com/watch?v=fX3JReuIMyo
