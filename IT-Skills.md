@@ -14,6 +14,9 @@ https://github.com/sushilshinde/learning/wiki/Databases
 ## Security 
 https://github.com/sushilshinde/learning/wiki/Security
 
+## Digital Marketing
+https://github.com/sushilshinde/learning/wiki/Digital-Marketing
+
 # Advanced Stack
 
 ## REST API
