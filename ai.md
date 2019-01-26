@@ -21,7 +21,7 @@ https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE
 
 https://www.youtube.com/watch?v=c27EwKNIanQ&list=PLlz0muypSBNYknvzMnyQd37CFEzpVXQGZ
 
-## Now learn Python
+## Now learn Python (only)
 
 The quick tutorial covers almost everything
 
@@ -31,8 +31,16 @@ but you want to really learn the language and how to write programs then this on
 
 https://www.youtube.com/watch?v=rfscVS0vtbw
 
+## Learn Data Science with Python
 
-# Machine Learning Andrew NG (Coursera)
+https://www.youtube.com/watch?v=B46jb5Q2NXE
+
+
+# Machine Learning 
+
+If you finish DS first this section is going to be relatively easy for you. There are multiples types of machine learning fields but keep it simple with these courses.
+
+## Andrew NG Course (Coursera)
 
 https://www.coursera.org/learn/machine-learning
 
