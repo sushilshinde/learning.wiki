@@ -2,10 +2,15 @@
 
 https://github.com/sushilshinde/learning/wiki/IT-Skills
 
+# Photography, Videography, and Editing
 
-# Geeky Stuff
+https://github.com/sushilshinde/learning/wiki/Photography
 
+# Music
+
+https://github.com/sushilshinde/learning/wiki/Music
+
+# Geeky
 https://github.com/sushilshinde/learning/wiki/Geeky-Stuff
 
-# Photography, Videography and Editing
-_typing..._
+
