@@ -21,6 +21,10 @@ https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE
 
 https://www.youtube.com/watch?v=c27EwKNIanQ&list=PLlz0muypSBNYknvzMnyQd37CFEzpVXQGZ
 
+Everything about statistics 
+
+https://www.youtube.com/user/BCFoltz/playlists
+
 ## Now learn Python (only)
 
 The quick tutorial covers almost everything
@@ -34,7 +38,6 @@ https://www.youtube.com/watch?v=rfscVS0vtbw
 ## Learn Data Science with Python
 
 https://www.youtube.com/watch?v=B46jb5Q2NXE
-
 
 # Machine Learning 
 
