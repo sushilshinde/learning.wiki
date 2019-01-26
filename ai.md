@@ -1,3 +1,5 @@
+AI is a big field but most employable skills are DS(data science) and ML (machine learning). They might feel similar and there is a great deal of overlap between them, there are [differences](https://www.simplilearn.com/data-science-vs-data-analytics-vs-machine-learning-article) 
+
 # Inspiration 
 This movie script was written by AI
 
