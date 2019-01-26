@@ -5,15 +5,30 @@ https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-
 
 # Data Science
 
-## Essence of linear algebra
+Most tutorials online start with Python and data science but my experience is don't start with programming first. There are some foundational understanding required to be really good at DS and ML like linear algebra, statistics, and probability. Don't assume you know it, your academics probably had different context and it was not intuitional. For DS/ML you need to these concepts as intuitions not as mere concepts.
 
-You might not need linear algebra immediately but gradually it will be difficult to understand advance literature in DS/ML. If you want to jump directly to the statistics section. There are very good courses on linear algebra on [Khan Academy](https://www.khanacademy.org/math/linear-algebra) for **from the scratch** but I found this series for intuitive understanding of the concepts 
+## Linear algebra
+
+You might not need linear algebra immediately but gradually it will be difficult to understand advance literature in DS/ML. If you can jump directly to the statistics section but at some point, you will need to learn linear algebra intuitively, what you learned in academics is useless, so don't assume you know it. There are very good courses on linear algebra on [Khan Academy](https://www.khanacademy.org/math/linear-algebra) for **from the scratch** but I found this series for intuitive understanding of the concepts 
+
+The essence of linear algebra series is a brilliant resource to learn concepts graphically
 
 https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab
 
 ## Statistics for DataScience
 
 https://www.youtube.com/watch?v=c27EwKNIanQ&list=PLlz0muypSBNYknvzMnyQd37CFEzpVXQGZ
+
+## Now learn Python
+
+The quick tutorial covers almost everything
+
+https://automatetheboringstuff.com/
+
+but you want to really learn the language and how to write programs then this one I found really good
+
+https://www.youtube.com/watch?v=rfscVS0vtbw
+
 
 # Machine Learning Andrew NG (Coursera)
 
